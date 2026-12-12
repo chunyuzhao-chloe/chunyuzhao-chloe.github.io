@@ -750,30 +750,6 @@
       showToast("已删除该期刊");
     });
 
-    document.getElementById("btn-export-csv").addEventListener("click", exportCSV);
-    document.getElementById("btn-export-json").addEventListener("click", exportJSON);
-
-    document.getElementById("input-import-json").addEventListener("change", (e) => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = () => {
-        try {
-          const imported = JSON.parse(String(reader.result));
-          if (!Array.isArray(imported)) throw new Error("格式错误");
-          journals = imported;
-          saveJournals();
-          populateFieldControls();
-          render();
-          showToast(`成功导入 ${imported.length} 本期刊`);
-        } catch (_) {
-          showToast("JSON 文件格式无效，导入失败");
-        }
-      };
-      reader.readAsText(file);
-      e.target.value = "";
-    });
-
     document.getElementById("btn-reset").addEventListener("click", () => {
       if (!confirm("确定要恢复为初始默认期刊列表吗？这会覆盖你的自定义修改和笔记。")) return;
       journals = structuredClone(window.DEFAULT_JOURNALS);
