@@ -1,6 +1,11 @@
 type = "card"
 title = "Teaching"
 [[items]]
+title = "Math Camp for Econ PhD Students"
+subtitle = "Instructor (University of Macau)"
+date = "2025"
+
+[[items]]
 title = "Intermediate Microeconomics"
 subtitle = "Teaching assistant, with Prof. Ernest Lai (University of Macau)"
 date = "2026"
@@ -9,11 +14,6 @@ date = "2026"
 title = "Advanced Microeconomics"
 subtitle = "Teaching assistant, with Prof. Inácio Bó (University of Macau)"
 date = "2024, 2026"
-
-[[items]]
-title = "Math Camp for Econ PhD Students"
-subtitle = "Instructor (University of Macau)"
-date = "2025"
 
 [[items]]
 title = "Experimental Economics Laboratory"
